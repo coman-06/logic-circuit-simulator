@@ -1,0 +1,27 @@
+# The files of the assistant (the Claude library for Java and what it needs), from Maven Central.
+# Used by: build.ps1 libs. Each line: SHA-256 sum, path.
+866570fc9153c1d90f87a58caca6f83a55c654624736b34be57e8566baaa91ec com/anthropic/anthropic-java-client-okhttp/3.27.0/anthropic-java-client-okhttp-3.27.0.jar
+a59fa24fdf1ffb594baecdbf0fd10010f977cea10236d487fe3464977a7377fa org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.9.0/kotlin-stdlib-jdk8-1.9.0.jar
+838902790b5a0e61e5fa6f88b5a5f25b42a6716057b142eac77508673512ebbe com/anthropic/anthropic-java-core/3.27.0/anthropic-java-core-3.27.0.jar
+b1050081b14bb7a3a7e55a4d3ef01b5dcfabc453b4573a4fc019767191d5f4e0 com/squareup/okhttp3/okhttp/4.12.0/okhttp-4.12.0.jar
+35aeffbe2db5aa446072cee50fcee48b7fa9e2fc51ca37c0cc7d7d0bc39d952e org/jetbrains/kotlin/kotlin-stdlib/1.9.0/kotlin-stdlib-1.9.0.jar
+b7979a7aac94055f0d9f1fd3b47ce5ffe1cb6032a842ba9fbe7186f085289178 org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.9.0/kotlin-stdlib-jdk7-1.9.0.jar
+7bc8383608fcda9869e139d920470dd7cbf486dfb76221f7421a409e2e30d2ec com/fasterxml/jackson/core/jackson-core/2.18.13/jackson-core-2.18.13.jar
+86711e5ca22a07118ef281b0766232017965a6588b0eec1280fbcab9e9401219 com/fasterxml/jackson/core/jackson-databind/2.18.13/jackson-databind-2.18.13.jar
+4667724877f1d37a689202da191e23efa7657c62eef93ccdac406eccfe5cdd0a com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar
+ba63bc64feb5866750ca72770108fbcbbed28862bc1cc577db7bd3ef9d2d007b com/standardwebhooks/standardwebhooks/1.2.0/standardwebhooks-1.2.0.jar
+66e571d19a2ac61842007194f7dad221f6a130671c0d99bf854279ef6458a16b io/swagger/core/v3/swagger-annotations/2.2.50/swagger-annotations-2.2.50.jar
+d58143928c049233653e6bf1282ff8a767ebdd5e6a82b3f336158c30e40b431d io/opentelemetry/opentelemetry-api/1.62.0/opentelemetry-api-1.62.0.jar
+1b074c3c1fce65e33fe9adad65a26eb7f81ecdf6b1460c83575ef45b70a11f6f com/fasterxml/jackson/core/jackson-annotations/2.18.13/jackson-annotations-2.18.13.jar
+e46c7555f0e07f59c9129c29232a008c7b876b4d1631aa1b671949999a584622 com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.13/jackson-datatype-jdk8-2.18.13.jar
+bd00ffd333039bac9752c95d3ed63042ba403d8486fa8f9e795934916b33b1f9 com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.13/jackson-datatype-jsr310-2.18.13.jar
+c8a566ae4207ef0a6782917b1ce8513fb6c27c16c4fa473321acb8afac0b0f83 com/fasterxml/jackson/module/jackson-module-kotlin/2.18.13/jackson-module-kotlin-2.18.13.jar
+2070159be514ea8ea3ce2c8b1ee7993e6ff60a93565a299f200629aa7df7f581 org/jetbrains/kotlin/kotlin-reflect/1.9.0/kotlin-reflect-1.9.0.jar
+ade4aeb301db4028ac6bcba016c31405677e37aae6eebaf13c99de3fdb3531b4 com/github/victools/jsonschema-generator/4.38.0/jsonschema-generator-4.38.0.jar
+36fbd3f1c27379c3ba8420ac2cb0b42411f7bc3b3df8bdd11d8d7e024a1c28ca com/github/victools/jsonschema-module-jackson/4.38.0/jsonschema-module-jackson-4.38.0.jar
+b76c0df657bcf88cca46d7ad540938552e10127a7c28d2136f62b631666997c1 com/github/victools/jsonschema-module-swagger-2/4.38.0/jsonschema-module-swagger-2-4.38.0.jar
+8ec86c3609222b9b6307bf40154c1f1c288d1f18ada0155409e7797adbdbe517 io/opentelemetry/opentelemetry-context/1.62.0/opentelemetry-context-1.62.0.jar
+cb868f231c5cceb89d795ea00e6e1b7a93b8f4ac1ce1d8be76dde322dff4a046 com/fasterxml/classmate/1.7.0/classmate-1.7.0.jar
+a12578dde1ba00bd9b816d388a0b879928d00bab3c83c240f7013bf4196c579a org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar
+67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412 com/squareup/okio/okio-jvm/3.6.0/okio-jvm-3.6.0.jar
+d6310bebde67d65c1519696728d8604005315ed08ab14071956fc0826fd71815 io/opentelemetry/opentelemetry-common/1.62.0/opentelemetry-common-1.62.0.jar

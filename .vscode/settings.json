@@ -1,0 +1,27 @@
+{
+    // Folders VS Code treats as Java source roots (application code + unit tests).
+    "java.project.sourcePaths": ["src", "test"],
+
+    // Where VS Code puts its own compiled .class files (build.ps1 uses build/ instead).
+    "java.project.outputPath": "bin",
+
+    // JUnit 4 + Hamcrest.
+    "java.project.referencedLibraries": ["lib/**/*.jar"],
+
+    // Java versions known to VS Code.
+    // The DEFAULT one sets the language level of this project: Java 8, so the editor
+    // flags anything that would not run on Java 8 (var, records, List.of, ...).
+    // Running/debugging from VS Code also uses Java 8, the same as double-clicking the final .jar.
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-1.8",
+            "path": "C:\\Program Files\\Java\\jre1.8.0_503",
+            "default": true
+        }
+    ],
+
+    "files.exclude": {
+        "bin": true,
+        "build": true
+    }
+}

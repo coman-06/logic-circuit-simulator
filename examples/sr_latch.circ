@@ -1,0 +1,15 @@
+# Logic Circuit Simulator v3
+# SR latch: S sets Q to 1, R sets it to 0, and Q keeps its value when both are 0
+# At the start it has no defined value, so the LEDs blink until S or R is switched on once
+COMPONENT SWITCH R 60 60
+COMPONENT SWITCH S 60 260
+COMPONENT NOR n1 240 60
+COMPONENT NOR n2 240 220
+COMPONENT LED Q 420 80
+COMPONENT LED NQ 420 240
+WIRE R.out0 n1.in0
+WIRE n2.out0 n1.in1
+WIRE n1.out0 n2.in0
+WIRE S.out0 n2.in1
+WIRE n1.out0 Q.in0
+WIRE n2.out0 NQ.in0

@@ -1,0 +1,5 @@
+# Logic Circuit Simulator v3
+# A clock that makes an LED blink: 5 ticks off, 5 ticks on
+COMPONENT CLOCK C1 60 60 5
+COMPONENT LED L1 220 60
+WIRE C1.out0 L1.in0

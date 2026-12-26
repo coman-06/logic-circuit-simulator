@@ -1,0 +1,42 @@
+# Logic Circuit Simulator v3
+# Counts from 0 to 9 and starts again. Every flip-flop holds one bit; the gates calculate the next number
+COMPONENT CLOCK C1 380 520 10
+COMPONENT XOR g1 160 140
+COMPONENT AND g2 320 160
+COMPONENT AND g3 160 260
+COMPONENT XOR g4 320 280
+COMPONENT AND g5 160 380
+COMPONENT AND g6 160 500 3
+COMPONENT OR g7 320 400
+COMPONENT DFF F0 500 40
+COMPONENT DFF F1 500 160
+COMPONENT DFF F2 500 280
+COMPONENT DFF F3 500 400
+COMPONENT DISPLAY D1 720 220
+WIRE C1.out0 F0.in1
+WIRE C1.out0 F1.in1
+WIRE C1.out0 F2.in1
+WIRE C1.out0 F3.in1
+WIRE F0.out1 F0.in0
+WIRE F0.out0 g1.in0
+WIRE F1.out0 g1.in1
+WIRE g1.out0 g2.in0
+WIRE F3.out1 g2.in1
+WIRE g2.out0 F1.in0
+WIRE F0.out0 g3.in0
+WIRE F1.out0 g3.in1
+WIRE g3.out0 g4.in0
+WIRE F2.out0 g4.in1
+WIRE g4.out0 F2.in0
+WIRE F0.out1 g5.in0
+WIRE F3.out0 g5.in1
+WIRE F0.out0 g6.in0
+WIRE F1.out0 g6.in1
+WIRE F2.out0 g6.in2
+WIRE g5.out0 g7.in0
+WIRE g6.out0 g7.in1
+WIRE g7.out0 F3.in0
+WIRE F3.out0 D1.in0
+WIRE F2.out0 D1.in1
+WIRE F1.out0 D1.in2
+WIRE F0.out0 D1.in3

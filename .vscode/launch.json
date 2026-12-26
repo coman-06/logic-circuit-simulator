@@ -1,0 +1,17 @@
+{
+    // Used by "Run" above main in Main.java.
+    // It adds the "examples" folder to the classpath, where the Examples menu finds the .circ files.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Logic Circuit Simulator",
+            "request": "launch",
+            "mainClass": "circuitsim.Main",
+            "classPaths": [
+                "$Auto",
+                "${workspaceFolder}/examples"
+            ]
+        }
+    ]
+}
